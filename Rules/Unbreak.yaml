@@ -7,6 +7,8 @@ payload:
   - DOMAIN,log.mmstat.com
   - DOMAIN,sycm.mmstat.com
   # > Streaming
+  - DOMAIN-SUFFIX,1zb.me
+  - DOMAIN-SUFFIX,5cj.tv
   - DOMAIN-KEYWORD,ddys
   - DOMAIN-SUFFIX,findjs.top
   - DOMAIN-SUFFIX,jiexicn.top
